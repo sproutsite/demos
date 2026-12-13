@@ -1,0 +1,17 @@
+# Changelog
+
+All notable changes to the Sproutsite theme demos will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
+and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+## [0.1.0] - 2026-12-13
+
+### Added
+
+- Ferncastle IT, a bilingual demo website (English and German) for a fictional IT consultancy, built with Sproutsite 0.7 once per official theme: Default, Minimal and Immersive.
+- Build script `npm run build:themes`, which builds every theme into its own folder in `dist/` with the matching production URL `https://demo-<theme>.sproutsite.dev`.
+- The footer links to the other theme demos and shows the demo version and the Sproutsite version it was built with.
+- GitHub Actions workflow that builds all themes on every push, on pull requests and weekly against the newest Sproutsite patch release.
