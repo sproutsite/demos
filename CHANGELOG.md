@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-13
+
 ### Changed
 
 - The two blog articles have their own generated illustrations instead of the starter hero image: a backup drive restoring documents and a sign-in confirmed on a phone. Prompts and provenance are in `docs/images.md`.
