@@ -1,5 +1,5 @@
 name: "Ferncastle IT"
-url: https://default.sproutsite.dev
+url: https://demo-default.sproutsite.dev
 base: /
 i18n:
     locale: en
@@ -56,10 +56,10 @@ footer:
     text: Ferncastle IT is a fictional company. This website demonstrates the Sproutsite themes.
     links:
         - label: Default theme
-          href: https://default.sproutsite.dev/
+          href: https://demo-default.sproutsite.dev/
         - label: Minimal theme
-          href: https://minimal.sproutsite.dev/
+          href: https://demo-minimal.sproutsite.dev/
         - label: Immersive theme
-          href: https://immersive.sproutsite.dev/
+          href: https://demo-immersive.sproutsite.dev/
         - label: Contact
           href: /contact/

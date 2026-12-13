@@ -45,7 +45,7 @@ try {
             siteFile,
             originalSite.replace(
                 urlLine,
-                `url: https://${theme}.sproutsite.dev`,
+                `url: https://demo-${theme}.sproutsite.dev`,
             ),
         );
         rmSync(output(theme), { recursive: true, force: true });

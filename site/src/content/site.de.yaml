@@ -27,10 +27,10 @@ footer:
     text: Ferncastle IT ist ein erfundenes Unternehmen. Diese Website zeigt die Sproutsite-Themes.
     links:
         - label: Theme Default
-          href: https://default.sproutsite.dev/de/
+          href: https://demo-default.sproutsite.dev/de/
         - label: Theme Minimal
-          href: https://minimal.sproutsite.dev/de/
+          href: https://demo-minimal.sproutsite.dev/de/
         - label: Theme Immersive
-          href: https://immersive.sproutsite.dev/de/
+          href: https://demo-immersive.sproutsite.dev/de/
         - label: Kontakt
           href: /kontakt/
