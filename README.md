@@ -1,5 +1,11 @@
 # Sproutsite theme demos
 
+[![Build theme demos](https://github.com/sproutsite/demos/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/sproutsite/demos/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/sproutsite/demos?logo=github&sort=semver)](https://github.com/sproutsite/demos/releases)
+[![Sproutsite version](https://img.shields.io/github/package-json/dependency-version/sproutsite/demos/sproutsite?filename=site%2Fpackage.json&logo=npm&label=sproutsite)](https://www.npmjs.com/package/sproutsite)
+[![License](https://img.shields.io/github/license/sproutsite/demos)](https://github.com/sproutsite/demos/blob/main/LICENSE)
+[![Documentation](https://img.shields.io/badge/docs-sproutsite.dev-0875C9)](https://sproutsite.dev/documentation/)
+
 One website, built once per official [Sproutsite](https://sproutsite.dev/) theme:
 
 | Theme     | Demo                                   |
