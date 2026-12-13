@@ -1,6 +1,6 @@
 ---
 title: IT, die läuft, während Sie arbeiten
-eyebrow: Ferncastle IT
+eyebrow: Demo-Website einer erfundenen IT-Firma
 type: big
 tone: brand
 actions:

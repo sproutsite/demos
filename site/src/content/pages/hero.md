@@ -1,6 +1,6 @@
 ---
 title: IT that runs while you work
-eyebrow: Ferncastle IT
+eyebrow: Demo website of a fictional IT company
 type: big
 tone: brand
 actions:

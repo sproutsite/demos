@@ -7,6 +7,11 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Changed
+
+- The homepage eyebrow says that this is a demo website of a fictional IT company (German: „Demo-Website einer erfundenen IT-Firma“).
+- Built with Sproutsite 0.7.1: Minimal centers its heroes; Immersive has a smaller hero title and eyebrows that start with `//`.
+
 ## [0.1.2] - 2026-12-13
 
 ### Added
