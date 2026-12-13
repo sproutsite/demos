@@ -7,6 +7,10 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Changed
+
+- Built with Sproutsite 0.7.2: in Minimal, the primary button in the hero is now light with green text and clearly stands out from the green hero.
+
 ## [0.1.4] - 2026-12-13
 
 ### Changed
