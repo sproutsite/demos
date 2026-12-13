@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-13
+
 ### Changed
 
 - The homepage eyebrow says that this is a demo website of a fictional IT company (German: „Demo-Website einer erfundenen IT-Firma“).
