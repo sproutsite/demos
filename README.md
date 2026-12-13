@@ -27,15 +27,19 @@ docs/images.md            prompts and provenance of the demo images
 
 Run them in `site/` with the Node.js version from `site/.nvmrc`.
 
-| Command                           | What it does                                                                |
-| --------------------------------- | --------------------------------------------------------------------------- |
-| `npm ci`                          | Installs the locked dependencies.                                           |
-| `npm run dev`                     | Previews the website with the Default theme.                                |
-| `npm run check`                   | Checks content, TypeScript and that the demo version matches everywhere.    |
-| `npm run build:themes`            | Builds all themes into `dist/default/`, `dist/minimal/`, `dist/immersive/`. |
-| `npm run build:themes -- minimal` | Builds only the named themes.                                               |
+| Command                             | What it does                                                                                                                     |
+| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| `npm ci`                            | Installs the locked dependencies.                                                                                                |
+| `npm run dev`                       | Previews the website with the Default theme.                                                                                     |
+| `npm run check`                     | Checks content, TypeScript and that the demo version matches everywhere.                                                         |
+| `npm run build:themes`              | Builds all themes into `dist/default/`, `dist/minimal/`, `dist/immersive/`.                                                      |
+| `npm run build:themes -- minimal`   | Builds only the named themes.                                                                                                    |
+| `npm run preview:themes`            | Serves the builds from `build:themes` on http://localhost:4401 (Default), 4402 (Minimal) and 4403 (Immersive). Stop with Ctrl+C. |
+| `npm run preview:themes -- minimal` | Serves only the named themes.                                                                                                    |
 
 `build:themes` changes two things per build and restores both afterwards: the theme that `src/themes/website/theme.ts` extends, and the `url` in `src/content/site.yaml`, so canonical links and the sitemap point to the theme's own subdomain.
+
+`preview:themes` serves the existing builds and does not rebuild them: run `npm run build:themes` first and again after every change. Like the production server, it serves `index.html` for folders, redirects folder paths without a trailing slash and answers unknown paths with `404.html` and status 404.
 
 To preview another theme locally, change `defaultTheme` in `src/themes/website/theme.ts` to `minimalTheme` or `immersiveTheme` and restart `npm run dev`. Do not commit that change.
 

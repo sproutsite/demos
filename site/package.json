@@ -11,7 +11,8 @@
         "check": "astro check && node scripts/check-version.ts",
         "build": "astro build",
         "preview": "astro preview",
-        "build:themes": "node scripts/build-themes.ts"
+        "build:themes": "node scripts/build-themes.ts",
+        "preview:themes": "node scripts/preview-themes.ts"
     },
     "dependencies": {
         "sproutsite": "~0.7.0",
