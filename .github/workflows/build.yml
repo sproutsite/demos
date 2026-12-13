@@ -1,0 +1,38 @@
+name: Build theme demos
+
+on:
+    push:
+        branches: [main]
+    pull_request:
+    schedule:
+        # Weekly, to notice when a new Sproutsite patch release breaks a theme.
+        - cron: "0 6 * * 1"
+    workflow_dispatch:
+
+permissions:
+    contents: read
+
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        defaults:
+            run:
+                working-directory: site
+        steps:
+            - uses: actions/checkout@v4
+            - uses: actions/setup-node@v4
+              with:
+                  node-version-file: site/.nvmrc
+                  cache: npm
+                  cache-dependency-path: site/package-lock.json
+            - run: npm ci
+            # Install the newest Sproutsite release within the tilde range,
+            # as `npm update` would on a real website.
+            - run: npm update sproutsite
+            - run: npm run check
+            - run: npm run build:themes
+            - uses: actions/upload-artifact@v4
+              with:
+                  name: theme-demos
+                  path: dist/
+                  retention-days: 7

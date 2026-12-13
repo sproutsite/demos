@@ -1,0 +1,36 @@
+i18n:
+    locale: de
+branding:
+    sharingImage:
+        alt: Vorschau der Website von Ferncastle IT
+blog:
+    hero:
+        title: Notizen
+        eyebrow: Aus dem Support
+        description: Kurze Artikel zu den IT-Fragen, die kleine Büros uns am häufigsten stellen.
+    articles:
+        heading: Neueste Notizen
+header:
+    links:
+        - label: Startseite
+          href: /
+        - label: Leistungen
+          href: /leistungen/
+        - label: Über uns
+          href: /ueber-uns/
+        - label: Notizen
+          href: /blog/
+        - label: Kontakt
+          href: /kontakt/
+        - type: language-switcher
+footer:
+    text: Ferncastle IT ist ein erfundenes Unternehmen. Diese Website zeigt die Sproutsite-Themes.
+    links:
+        - label: Theme Default
+          href: https://default.sproutsite.dev/de/
+        - label: Theme Minimal
+          href: https://minimal.sproutsite.dev/de/
+        - label: Theme Immersive
+          href: https://immersive.sproutsite.dev/de/
+        - label: Kontakt
+          href: /kontakt/

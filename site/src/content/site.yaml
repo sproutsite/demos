@@ -1,0 +1,65 @@
+name: "Ferncastle IT"
+url: https://default.sproutsite.dev
+base: /
+i18n:
+    locale: en
+    defaultLocale: en
+    locales: [en, de]
+branding:
+    logo:
+        src: /branding/logo.svg
+        width: 40
+        height: 40
+        showName: true
+    icons:
+        favicon: /branding/favicon.svg
+        shortcut: /branding/favicon.ico
+        appleTouch: /branding/apple-touch-icon.png
+        app192: /branding/icon-192.png
+        app512: /branding/icon-512.png
+    sharingImage:
+        src: /branding/sharing-image.png
+        alt: Ferncastle IT website preview
+hero:
+    classes:
+        - ss-hero--starter-waves
+    background-image: /images/hero.jpg
+links:
+    external:
+        newTab: true
+        icon: true
+search:
+    enabled: true
+blog:
+    hero:
+        title: Notes
+        eyebrow: From the help desk
+        description: Short articles on the IT questions small offices ask us most.
+    articles:
+        heading: Latest notes
+header:
+    links:
+        - label: Home
+          href: /
+        - label: Services
+          href: /services/
+        - label: About
+          href: /about/
+        - label: Notes
+          href: /blog/
+        - label: Contact
+          href: /contact/
+        - type: language-switcher
+footer:
+    background-image: /images/footer.webp
+    builtWith: true
+    text: Ferncastle IT is a fictional company. This website demonstrates the Sproutsite themes.
+    links:
+        - label: Default theme
+          href: https://default.sproutsite.dev/
+        - label: Minimal theme
+          href: https://minimal.sproutsite.dev/
+        - label: Immersive theme
+          href: https://immersive.sproutsite.dev/
+        - label: Contact
+          href: /contact/
