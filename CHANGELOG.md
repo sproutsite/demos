@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.2] - 2026-12-13
+
 ### Added
 
 - `robots.txt` that allows all crawlers, so requests for it no longer end in a 404. Indexing stays blocked by the `X-Robots-Tag: noindex` header on the server.
