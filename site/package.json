@@ -8,7 +8,7 @@
     },
     "scripts": {
         "dev": "astro dev",
-        "check": "astro check",
+        "check": "astro check && node scripts/check-version.ts",
         "build": "astro build",
         "preview": "astro preview",
         "build:themes": "node scripts/build-themes.ts"

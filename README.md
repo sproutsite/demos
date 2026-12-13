@@ -19,6 +19,7 @@ site/                     the website, created with create-sproutsite
     src/content/          pages, blog articles and site.yaml
     scripts/build-themes.ts
 dist/<theme>/             build output per theme (ignored by Git)
+VERSION, CHANGELOG.md     version and release notes of the demos
 docs/images.md            prompts and provenance of the demo images
 ```
 
@@ -30,7 +31,7 @@ Run them in `site/` with the Node.js version from `site/.nvmrc`.
 | --------------------------------- | --------------------------------------------------------------------------- |
 | `npm ci`                          | Installs the locked dependencies.                                           |
 | `npm run dev`                     | Previews the website with the Default theme.                                |
-| `npm run check`                   | Checks content and TypeScript.                                              |
+| `npm run check`                   | Checks content, TypeScript and that the demo version matches everywhere.    |
 | `npm run build:themes`            | Builds all themes into `dist/default/`, `dist/minimal/`, `dist/immersive/`. |
 | `npm run build:themes -- minimal` | Builds only the named themes.                                               |
 
@@ -48,6 +49,18 @@ cd ../demos/site && npm install ../../sproutsite/sproutsite-<version>.tgz
 npm run build:themes
 git checkout package.json package-lock.json
 ```
+
+## Versions and releases
+
+The demos have their own version, independent of Sproutsite. The footer of every demo shows it with a link to its GitHub release, next to the Sproutsite version the demo was built with.
+
+Raise the version when the content, settings or build of the demos change in a way worth noting, for example new pages or a switch to a new Sproutsite minor version:
+
+1. Add the release to `CHANGELOG.md` (Keep a Changelog) and set the version in `VERSION`.
+2. Set the same version in `site/package.json` and both root `version` fields of `site/package-lock.json`.
+3. Update the label and link of the version entry under `footer.links` in `site/src/content/site.yaml` and `site.de.yaml`.
+4. Run `npm run check` in `site/`; it fails if one of these places differs.
+5. Commit as `Release <version>`, then tag `<version>` (without `v`, as in Sproutsite) and create the GitHub release.
 
 ## Deployment
 

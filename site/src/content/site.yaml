@@ -52,6 +52,7 @@ header:
         - type: language-switcher
 footer:
     background-image: /images/footer.webp
+    showVersion: true
     builtWith: true
     text: Ferncastle IT is a fictional company. This website demonstrates the Sproutsite themes.
     links:
@@ -63,3 +64,5 @@ footer:
           href: https://demo-immersive.sproutsite.dev/
         - label: Contact
           href: /contact/
+        - label: Demo version 0.1.0
+          href: https://github.com/sproutsite/demos/releases/tag/0.1.0
