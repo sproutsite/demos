@@ -7,6 +7,12 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-13
+
+### Added
+
+- `npm run preview:themes` serves the theme builds side by side on http://localhost:4401 (Default), 4402 (Minimal) and 4403 (Immersive), with folder index pages, trailing-slash redirects and the 404 page as on the production server.
+
 ## [0.1.0] - 2026-12-13
 
 ### Added
