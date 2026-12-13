@@ -1,10 +1,12 @@
 # Sproutsite theme demos
 
-[![Build theme demos](https://github.com/sproutsite/demos/actions/workflows/build.yml/badge.svg?branch=main)](https://github.com/sproutsite/demos/actions/workflows/build.yml)
-[![Release](https://img.shields.io/github/v/release/sproutsite/demos?logo=github&sort=semver)](https://github.com/sproutsite/demos/releases)
-[![Sproutsite version](https://img.shields.io/github/package-json/dependency-version/sproutsite/demos/sproutsite?filename=site%2Fpackage.json&logo=npm&label=sproutsite)](https://www.npmjs.com/package/sproutsite)
-[![License](https://img.shields.io/github/license/sproutsite/demos)](https://github.com/sproutsite/demos/blob/main/LICENSE)
-[![Documentation](https://img.shields.io/badge/docs-sproutsite.dev-0875C9)](https://sproutsite.dev/documentation/)
+[![CI](https://img.shields.io/github/actions/workflow/status/sproutsite/demos/build.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/sproutsite/demos/actions/workflows/build.yml)
+[![Release](https://img.shields.io/github/v/release/sproutsite/demos?sort=semver&label=release&logo=github&color=blue)](https://github.com/sproutsite/demos/releases)
+[![Sproutsite version](https://img.shields.io/github/package-json/dependency-version/sproutsite/demos/sproutsite?filename=site%2Fpackage.json&label=sproutsite&logo=npm&color=blue)](https://www.npmjs.com/package/sproutsite)
+[![Node.js version](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fsproutsite%2Fdemos%2Fmain%2Fsite%2Fpackage.json&query=%24.engines.node&label=node&logo=nodedotjs&logoColor=white&color=5FA04E)](https://github.com/sproutsite/demos/blob/main/site/.nvmrc)
+[![License](https://img.shields.io/github/license/sproutsite/demos?label=license&color=yellow)](https://github.com/sproutsite/demos/blob/main/LICENSE)
+[![Live](https://img.shields.io/badge/live-demo--default.sproutsite.dev-0F9D8C)](https://demo-default.sproutsite.dev/)
+[![Documentation](https://img.shields.io/badge/docs-sproutsite.dev-0B1F3A)](https://sproutsite.dev/documentation/)
 
 One website, built once per official [Sproutsite](https://sproutsite.dev/) theme:
 
