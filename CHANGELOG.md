@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-14
+
 ### Added
 
 - Legal notice and privacy policy in English (`/legal-notice/`, `/privacy-policy/`) and German (`/de/impressum/`, `/de/datenschutz/`), linked in the footer. They come from the create-sproutsite 0.5.2 starter and show marked example data, because the demo has no operator details; the build warns about it on purpose.
