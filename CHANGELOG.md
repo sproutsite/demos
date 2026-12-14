@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-14
+
 ### Changed
 
 - The footer groups its links like sproutsite.dev: “Themes” links the three theme demos, “Ferncastle IT” links Services, About and Contact. Below the line remain only the legal notice, the privacy policy and the demo version.
