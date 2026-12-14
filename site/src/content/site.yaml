@@ -59,15 +59,30 @@ footer:
     showVersion: true
     builtWith: true
     text: Ferncastle IT is a fictional company. This website demonstrates the Sproutsite themes.
+    groups:
+        - title: Themes
+          links:
+              - label: Default theme
+                href: https://demo-default.sproutsite.dev/
+                icon: Palette
+              - label: Minimal theme
+                href: https://demo-minimal.sproutsite.dev/
+                icon: Feather
+              - label: Immersive theme
+                href: https://demo-immersive.sproutsite.dev/
+                icon: Mountain
+        - title: Ferncastle IT
+          links:
+              - label: Services
+                href: /services/
+                icon: Wrench
+              - label: About
+                href: /about/
+                icon: Users
+              - label: Contact
+                href: /contact/
+                icon: Mail
     links:
-        - label: Default theme
-          href: https://demo-default.sproutsite.dev/
-        - label: Minimal theme
-          href: https://demo-minimal.sproutsite.dev/
-        - label: Immersive theme
-          href: https://demo-immersive.sproutsite.dev/
-        - label: Contact
-          href: /contact/
         - label: Legal notice
           href: /legal-notice/
         - label: Privacy policy
