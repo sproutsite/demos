@@ -7,6 +7,17 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Added
+
+- Legal notice and privacy policy in English (`/legal-notice/`, `/privacy-policy/`) and German (`/de/impressum/`, `/de/datenschutz/`), linked in the footer. They come from the create-sproutsite 0.5.2 starter and show marked example data, because the demo has no operator details; the build warns about it on purpose.
+- Breadcrumbs (`breadcrumbs.enabled: true`). The blog articles show “Home › Notes” above their title.
+- Every section on the homepage, About, Services and Contact starts with an eyebrow, so the three themes' eyebrow styles are visible on more pages.
+
+### Changed
+
+- Built with Sproutsite 0.7.5; the footer shows this version.
+- The theme is chosen with `theme` in `src/content/site.yaml`, and `src/themes/website/theme.ts` extends `siteTheme`, as in websites from create-sproutsite 0.5.1 and later. `build:themes` selects each theme with `SPROUTSITE_THEME` instead of rewriting `theme.ts`.
+
 ## [0.1.5] - 2026-12-13
 
 ### Changed

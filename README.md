@@ -45,11 +45,11 @@ Run them in `site/` with the Node.js version from `site/.nvmrc`.
 | `npm run preview:themes`            | Serves the builds from `build:themes` on http://localhost:4401 (Default), 4402 (Minimal) and 4403 (Immersive). Stop with Ctrl+C. |
 | `npm run preview:themes -- minimal` | Serves only the named themes.                                                                                                    |
 
-`build:themes` changes two things per build and restores both afterwards: the theme that `src/themes/website/theme.ts` extends, and the `url` in `src/content/site.yaml`, so canonical links and the sitemap point to the theme's own subdomain.
+`build:themes` selects each theme with the `SPROUTSITE_THEME` environment variable and changes the `url` in `src/content/site.yaml` per build, so canonical links and the sitemap point to the theme's own subdomain. It restores `site.yaml` afterwards. `src/themes/website/theme.ts` extends `siteTheme`, the theme named in `site.yaml`.
 
 `preview:themes` serves the existing builds and does not rebuild them: run `npm run build:themes` first and again after every change. Like the production server, it serves `index.html` for folders, redirects folder paths without a trailing slash and answers unknown paths with `404.html` and status 404.
 
-To preview another theme locally, change `defaultTheme` in `src/themes/website/theme.ts` to `minimalTheme` or `immersiveTheme` and restart `npm run dev`. Do not commit that change.
+To preview another theme locally, run `SPROUTSITE_THEME=minimal npm run dev` or `SPROUTSITE_THEME=immersive npm run dev`. Changing `theme` in `src/content/site.yaml` works too, but do not commit that change.
 
 ## Test against an unreleased Sproutsite
 

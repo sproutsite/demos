@@ -11,6 +11,8 @@ const site = parse(readFileSync('src/content/site.yaml', 'utf8')) as {
 const config = createSproutsiteConfig({
     theme,
     styles: ['./src/styles/backgrounds.css', './src/styles/custom.css'],
+    // The demo has no operator details: the legal pages show marked examples.
+    legalPlaceholders: 'warn',
 });
 
 export default defineConfig(

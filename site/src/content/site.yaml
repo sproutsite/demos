@@ -1,6 +1,8 @@
 name: "Ferncastle IT"
 url: https://demo-default.sproutsite.dev
 base: /
+# Official look: default, minimal or immersive. Restart npm run dev after a change.
+theme: default
 i18n:
     locale: en
     defaultLocale: en
@@ -24,6 +26,8 @@ hero:
     classes:
         - ss-hero--starter-waves
     background-image: /images/hero.jpg
+breadcrumbs:
+    enabled: true
 links:
     external:
         newTab: true
@@ -64,5 +68,9 @@ footer:
           href: https://demo-immersive.sproutsite.dev/
         - label: Contact
           href: /contact/
+        - label: Legal notice
+          href: /legal-notice/
+        - label: Privacy policy
+          href: /privacy-policy/
         - label: Demo version 0.1.5
           href: https://github.com/sproutsite/demos/releases/tag/0.1.5
