@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.8] - 2026-12-17
+
 ### Changed
 
 - Use Sproutsite 0.8.1. The footer's “Built with Sproutsite” mark shows the new Sproutsite symbol.
