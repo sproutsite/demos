@@ -15,7 +15,7 @@
         "preview:themes": "node scripts/preview-themes.ts"
     },
     "dependencies": {
-        "sproutsite": "~0.7.5",
+        "sproutsite": "~0.8.1",
         "astro": "^7.4.12",
         "@astrojs/mdx": "^8.1.6"
     },

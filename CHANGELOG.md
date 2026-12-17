@@ -7,6 +7,11 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Changed
+
+- Use Sproutsite 0.8.1. The footer's “Built with Sproutsite” mark shows the new Sproutsite symbol.
+- The blog overview shows the full RSS subscribe box below the article list (`blog.subscribe: full`): a short explanation of feed readers, the feed address with a copy button and a link to the feed.
+
 ## [0.1.7] - 2026-12-14
 
 ### Changed

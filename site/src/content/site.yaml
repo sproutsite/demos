@@ -41,6 +41,7 @@ blog:
         description: Short articles on the IT questions small offices ask us most.
     articles:
         heading: Latest notes
+    subscribe: full
 header:
     links:
         - label: Home
