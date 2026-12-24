@@ -4,6 +4,8 @@ tone:
     even: muted
 ---
 
+import { Alert } from 'sproutsite/components';
+import { ContentTable } from 'sproutsite/components';
 import { Eyebrow } from 'sproutsite/components';
 
 <Eyebrow>Absicherung</Eyebrow>
@@ -12,8 +14,18 @@ import { Eyebrow } from 'sproutsite/components';
 
 Eine Sicherung hilft nur, wenn sie sich wiederherstellen lässt. Wir sichern Dateien und Postfächer jede Nacht an zwei getrennten Orten und stellen jeden Monat eine Stichprobe wieder her. Sie erhalten einen kurzen Bericht mit dem Ergebnis.
 
+<ContentTable caption="Sicherungsplan" variant="striped">
+
 | Was                        | Wie oft   | Aufbewahrung |
 | -------------------------- | --------- | ------------ |
 | Dateien auf Netzlaufwerken | täglich   | 90 Tage      |
 | Postfächer                 | täglich   | 90 Tage      |
 | Testwiederherstellung      | monatlich | im Bericht   |
+
+</ContentTable>
+
+<Alert variant="info" style="soft">
+    **Gut zu wissen:** Schlägt eine Testwiederherstellung fehl, beheben wir die
+    Ursache in derselben Woche und wiederholen den Test. Der Bericht zeigt beide
+    Ergebnisse.
+</Alert>

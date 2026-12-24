@@ -1,0 +1,62 @@
+---
+tone:
+    odd: default
+    even: muted
+---
+
+import { Pricing, PricingPlan } from 'sproutsite/components';
+import { Eyebrow } from 'sproutsite/components';
+
+<Eyebrow>Prices</Eyebrow>
+
+## Packages per workplace
+
+All prices are per computer and month, plus VAT. Servers, printers and the network are included in every package.
+
+<Pricing>
+    <PricingPlan
+        name="Essentials"
+        price="€39"
+        period="per workplace and month"
+        description="For offices that mainly need things to keep running."
+        actionLabel="Request an offer"
+        actionHref="/contact/"
+    >
+
+        - Updates and virus protection
+        - Nightly backups with a monthly test restore
+        - Support by email on working days
+
+    </PricingPlan>
+    <PricingPlan
+        name="Office"
+        price="€69"
+        period="per workplace and month"
+        description="For offices that cannot afford a day without IT."
+        featured
+        badge="Chosen most often"
+        actionLabel="Request an offer"
+        actionHref="/contact/"
+    >
+
+        - Everything in Essentials
+        - Phone support with a reply within 2 hours
+        - Password manager and two-factor sign-in
+        - Devices replaced on schedule
+
+    </PricingPlan>
+    <PricingPlan
+        name="Practice"
+        price="On request"
+        description="For medical practices and firms with special software."
+        actionLabel="Talk to us"
+        actionHref="/contact/"
+    >
+
+        - Everything in Office
+        - Care of practice or accounting software
+        - On-site visits included
+
+    </PricingPlan>
+
+</Pricing>

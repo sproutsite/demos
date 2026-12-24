@@ -7,6 +7,21 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Added
+
+- Home: a “Small team, steady results” section with three figures (`Stats`) and a customer quote (`Testimonial`).
+- Services: package prices with a featured plan (`Pricing`) and frequently asked questions (`Accordion`). The backup schedule is a striped table with a caption (`ContentTable`), followed by a note (`Alert`).
+- About: the four team members with initials (`TeamMember`) and the company history (`Timeline`).
+- Contact: the four steps from first email to inventory (`Steps`).
+
+### Changed
+
+- Use Sproutsite 0.8.8.
+
+### Security
+
+- Override `postcss-selector-parser`, `css-what` and `domutils` with fixed versions, so `npm audit` reports no vulnerabilities.
+
 ## [0.1.8] - 2026-12-17
 
 ### Changed

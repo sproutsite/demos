@@ -1,0 +1,34 @@
+---
+tone:
+    odd: default
+    even: muted
+---
+
+import { Timeline, TimelineItem } from 'sproutsite/components';
+import { Eyebrow } from 'sproutsite/components';
+
+<Eyebrow>Geschichte</Eyebrow>
+
+## Von zwei Gründern zu 30 Büros
+
+<Timeline layout="alternate">
+    <TimelineItem date="2014" title="Gründung" icon="Rocket">
+        Jonas und Clara starten mit drei Architekturbüros aus ihrem früheren
+        Arbeitsumfeld.
+    </TimelineItem>
+    <TimelineItem date="2017" title="Erste Arztpraxis" icon="Stethoscope">
+        Praxissoftware und Datenschutzregeln werden zum zweiten Schwerpunkt.
+    </TimelineItem>
+    <TimelineItem
+        date="2020"
+        title="Monatliche Testwiederherstellung"
+        icon="DatabaseBackup"
+    >
+        Nachdem bei einem Kunden eine Wiederherstellung anderswo gescheitert
+        war, testen wir jede Sicherung monatlich.
+    </TimelineItem>
+    <TimelineItem date="2023" title="Ein Team aus vier" icon="Users">
+        Emil und Lea kommen dazu. Seitdem hat jedes Büro eine feste
+        Ansprechperson und eine Vertretung.
+    </TimelineItem>
+</Timeline>

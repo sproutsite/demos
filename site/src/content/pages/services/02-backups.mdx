@@ -4,6 +4,8 @@ tone:
     even: muted
 ---
 
+import { Alert } from 'sproutsite/components';
+import { ContentTable } from 'sproutsite/components';
 import { Eyebrow } from 'sproutsite/components';
 
 <Eyebrow>Safety net</Eyebrow>
@@ -12,8 +14,17 @@ import { Eyebrow } from 'sproutsite/components';
 
 A backup only helps if it can be restored. We back up files and mailboxes every night to two separate locations and restore a sample every month. You receive a short report with the result.
 
+<ContentTable caption="Backup schedule" variant="striped">
+
 | What                   | How often | Kept for  |
 | ---------------------- | --------- | --------- |
 | Files on shared drives | daily     | 90 days   |
 | Mailboxes              | daily     | 90 days   |
 | Test restore           | monthly   | in report |
+
+</ContentTable>
+
+<Alert variant="info" style="soft">
+    **Good to know:** If a test restore fails, we fix the cause the same week
+    and repeat the test. The report shows both results.
+</Alert>

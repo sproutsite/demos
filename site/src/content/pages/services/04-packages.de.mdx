@@ -1,0 +1,62 @@
+---
+tone:
+    odd: default
+    even: muted
+---
+
+import { Pricing, PricingPlan } from 'sproutsite/components';
+import { Eyebrow } from 'sproutsite/components';
+
+<Eyebrow>Preise</Eyebrow>
+
+## Pakete pro Arbeitsplatz
+
+Alle Preise gelten pro Computer und Monat, zuzüglich Umsatzsteuer. Server, Drucker und Netzwerk sind in jedem Paket enthalten.
+
+<Pricing>
+    <PricingPlan
+        name="Basis"
+        price="39 €"
+        period="pro Arbeitsplatz und Monat"
+        description="Für Büros, in denen vor allem alles laufen soll."
+        actionLabel="Angebot anfragen"
+        actionHref="/kontakt/"
+    >
+
+        - Updates und Virenschutz
+        - Nächtliche Sicherung mit monatlicher Testwiederherstellung
+        - Support per E-Mail an Werktagen
+
+    </PricingPlan>
+    <PricingPlan
+        name="Büro"
+        price="69 €"
+        period="pro Arbeitsplatz und Monat"
+        description="Für Büros, die sich keinen Tag ohne IT leisten können."
+        featured
+        badge="Am häufigsten gewählt"
+        actionLabel="Angebot anfragen"
+        actionHref="/kontakt/"
+    >
+
+        - Alles aus Basis
+        - Telefon-Support mit Rückmeldung innerhalb von 2 Stunden
+        - Passwortmanager und Zwei-Faktor-Anmeldung
+        - Geräteaustausch nach Plan
+
+    </PricingPlan>
+    <PricingPlan
+        name="Praxis"
+        price="Auf Anfrage"
+        description="Für Arztpraxen und Kanzleien mit Spezialsoftware."
+        actionLabel="Gespräch vereinbaren"
+        actionHref="/kontakt/"
+    >
+
+        - Alles aus Büro
+        - Betreuung der Praxis- oder Kanzleisoftware
+        - Termine vor Ort inklusive
+
+    </PricingPlan>
+
+</Pricing>

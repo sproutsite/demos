@@ -4,6 +4,8 @@ tone:
     even: muted
 ---
 
+import { TeamMember } from 'sproutsite/components';
+import { Column, Columns } from 'sproutsite/components';
 import { Eyebrow } from 'sproutsite/components';
 
 <Eyebrow>Team</Eyebrow>
@@ -13,3 +15,34 @@ import { Eyebrow } from 'sproutsite/components';
 We are four people and look after around 30 offices: architects, tax advisers, medical practices and small agencies. Each office has one main contact and a second person who knows the setup when the first is on vacation.
 
 We stay small so that we know every customer. When four people can no longer do everything well, we say so instead of taking on more.
+
+<Columns>
+    <Column span={3}>
+        <TeamMember
+            name="Jonas Weber"
+            role="Founder, networks and servers"
+            color="primary"
+        />
+    </Column>
+    <Column span={3}>
+        <TeamMember
+            name="Clara Brandt"
+            role="Founder, customer contact"
+            color="secondary"
+        />
+    </Column>
+    <Column span={3}>
+        <TeamMember
+            name="Emil Sauer"
+            role="Workplaces and devices"
+            color="accent"
+        />
+    </Column>
+    <Column span={3}>
+        <TeamMember
+            name="Lea Yilmaz"
+            role="Backups and security"
+            color="neutral"
+        />
+    </Column>
+</Columns>

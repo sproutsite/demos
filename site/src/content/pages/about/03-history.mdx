@@ -1,0 +1,33 @@
+---
+tone:
+    odd: default
+    even: muted
+---
+
+import { Timeline, TimelineItem } from 'sproutsite/components';
+import { Eyebrow } from 'sproutsite/components';
+
+<Eyebrow>History</Eyebrow>
+
+## From two founders to 30 offices
+
+<Timeline layout="alternate">
+    <TimelineItem date="2014" title="Founded" icon="Rocket">
+        Jonas and Clara start with three architecture offices from their former
+        employer.
+    </TimelineItem>
+    <TimelineItem date="2017" title="First medical practice" icon="Stethoscope">
+        Practice software and data protection rules become a second focus.
+    </TimelineItem>
+    <TimelineItem
+        date="2020"
+        title="Monthly test restores"
+        icon="DatabaseBackup"
+    >
+        After a customer's failed restore elsewhere, every backup gets a monthly
+        test.
+    </TimelineItem>
+    <TimelineItem date="2023" title="A team of four" icon="Users">
+        Emil and Lea join, so every office has a main contact and a deputy.
+    </TimelineItem>
+</Timeline>

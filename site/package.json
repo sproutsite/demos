@@ -15,7 +15,7 @@
         "preview:themes": "node scripts/preview-themes.ts"
     },
     "dependencies": {
-        "sproutsite": "~0.8.1",
+        "sproutsite": "~0.8.8",
         "astro": "^7.4.12",
         "@astrojs/mdx": "^8.1.6"
     },
@@ -24,5 +24,10 @@
         "pagefind": "1.6.0",
         "typescript": "^6.0.3",
         "yaml": "^2.9.1"
+    },
+    "overrides": {
+        "postcss-selector-parser": "^6.1.5",
+        "css-what": "^8.1.0",
+        "domutils": "^4.1.2"
     }
 }
