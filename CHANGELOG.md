@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.9] - 2026-12-24
+
 ### Added
 
 - Home: a “Small team, steady results” section with three figures (`Stats`) and a customer quote (`Testimonial`).
