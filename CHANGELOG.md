@@ -7,6 +7,12 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.10] - 2026-12-27
+
+### Changed
+
+- Use Sproutsite 0.8.9.
+
 ## [0.1.9] - 2026-12-24
 
 ### Added
