@@ -1,8 +1,6 @@
 <h1 align="center">
-    <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sproutsite/sproutsite/main/public/brand/sproutsite-logo-horizontal-dark.svg">
-        <img src="https://raw.githubusercontent.com/sproutsite/sproutsite/main/public/brand/sproutsite-logo-horizontal-light.svg" alt="Sproutsite" width="400">
-    </picture>
+    <a href="https://sproutsite.dev/"><img src="https://raw.githubusercontent.com/sproutsite/sproutsite/main/public/brand/sproutsite-logo-horizontal-light.svg#gh-light-mode-only" alt="Sproutsite" width="400"></a>
+    <a href="https://sproutsite.dev/"><img src="https://raw.githubusercontent.com/sproutsite/sproutsite/main/public/brand/sproutsite-logo-horizontal-dark.svg#gh-dark-mode-only" alt="Sproutsite" width="400"></a>
 </h1>
 
 <div align="center">
