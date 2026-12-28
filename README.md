@@ -1,4 +1,11 @@
-# Sproutsite theme demos
+<h1 align="center">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sproutsite/sproutsite/main/public/brand/sproutsite-logo-horizontal-dark.svg">
+        <img src="https://raw.githubusercontent.com/sproutsite/sproutsite/main/public/brand/sproutsite-logo-horizontal-light.svg" alt="Sproutsite" width="400">
+    </picture>
+</h1>
+
+<div align="center">
 
 [![CI](https://img.shields.io/github/actions/workflow/status/sproutsite/demos/build.yml?branch=main&label=CI&logo=githubactions&logoColor=white)](https://github.com/sproutsite/demos/actions/workflows/build.yml)
 [![Release](https://img.shields.io/github/v/release/sproutsite/demos?sort=semver&label=release&logo=github&color=blue)](https://github.com/sproutsite/demos/releases)
@@ -7,6 +14,10 @@
 [![License](https://img.shields.io/github/license/sproutsite/demos?label=license&color=yellow)](https://github.com/sproutsite/demos/blob/main/LICENSE)
 [![Live](https://img.shields.io/badge/live-demo--default.sproutsite.dev-0F9D8C)](https://demo-default.sproutsite.dev/)
 [![Documentation](https://img.shields.io/badge/docs-sproutsite.dev-0B1F3A)](https://sproutsite.dev/documentation/)
+
+</div>
+
+**Sproutsite theme demos**
 
 One website, built once per official [Sproutsite](https://sproutsite.dev/) theme:
 
