@@ -7,6 +7,13 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.11] - 2026-12-28
+
+### Changed
+
+- Use Sproutsite 0.8.12. The footer shows the new “Built with Sproutsite” icon.
+- README: the light and dark Sproutsite logo above the badges.
+
 ## [0.1.10] - 2026-12-27
 
 ### Changed
