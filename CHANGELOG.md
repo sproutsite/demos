@@ -7,6 +7,14 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.1.12] - 2026-12-29
+
+### Changed
+
+- Use Sproutsite 0.8.14.
+- The site search leaves out pages with `noindex: true` in their `page.yaml`, as in the Sproutsite 0.8.14 starter.
+- `.env.dist` lists the optional `LEGAL_PHONE` and `GOOGLE_MAPS_EMBED_KEY`, and `.gitignore` excludes the private `site.local.yaml` overlays, as in the starter.
+
 ## [0.1.11] - 2026-12-28
 
 ### Changed
