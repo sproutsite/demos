@@ -12,16 +12,18 @@
         "build": "astro build",
         "preview": "astro preview",
         "build:themes": "node scripts/build-themes.ts",
-        "preview:themes": "node scripts/preview-themes.ts"
+        "preview:themes": "node scripts/preview-themes.ts",
+        "favicons:generate": "node scripts/generate-favicons.ts"
     },
     "dependencies": {
-        "sproutsite": "~0.8.19",
+        "@astrojs/mdx": "^8.1.6",
         "astro": "^7.4.12",
-        "@astrojs/mdx": "^8.1.6"
+        "sproutsite": "~0.8.19"
     },
     "devDependencies": {
         "@astrojs/check": "^0.9.10",
         "pagefind": "1.6.0",
+        "sharp": "^0.35.6",
         "typescript": "^6.0.3",
         "yaml": "^2.9.1"
     },

@@ -7,6 +7,8 @@ a visual reference supplied by the Sproutsite maintainer.
 Source project: https://github.com/sproutsite/sproutsite
 
 Licensed under the Apache License, Version 2.0. See LICENSE.txt in this directory.
-The artwork contains no Sproutsite logo, third-party images or embedded fonts.
+The artwork contains no third-party images or embedded fonts. The favicons in
+branding/favicons/ show the Sproutsite symbol; the license does not grant
+trademark rights to it.
 Preserve applicable notices when redistributing these files. No visible website
 footer attribution is required by this notice.

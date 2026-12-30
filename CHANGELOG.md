@@ -7,6 +7,10 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Changed
+
+- Each demo has its own favicon: the monochrome Sproutsite symbol in the theme's primary color on its page background. `npm run favicons:generate` recreates them.
+
 ## [0.2.0] - 2026-12-30
 
 ### Added

@@ -39,6 +39,8 @@ The repository also checks that Sproutsite and its themes work together in a web
 site/                     the website, created with create-sproutsite
     src/content/          pages, blog articles and site.yaml
     scripts/build-themes.ts
+    branding/             source of the favicons: the monochrome Sproutsite symbol
+    public/branding/favicons/<theme>/  favicons per theme, from favicons:generate
 dist/<theme>/             build output per theme (ignored by Git)
 VERSION, CHANGELOG.md     version and release notes of the demos
 docs/images.md            prompts and provenance of the demo images
@@ -57,12 +59,13 @@ Run them in `site/` with the Node.js version from `site/.nvmrc`.
 | `npm run build:themes -- minimal`   | Builds only the named themes.                                                                                                                 |
 | `npm run preview:themes`            | Serves the builds from `build:themes` on http://localhost:4401 (Default), 4402 (Minimal), 4403 (Immersive) and 4404 (Warm). Stop with Ctrl+C. |
 | `npm run preview:themes -- minimal` | Serves only the named themes.                                                                                                                 |
+| `npm run favicons:generate`         | Recreates the favicons of every theme in `public/branding/favicons/`.                                                                         |
 
-`build:themes` selects each theme with the `SPROUTSITE_THEME` environment variable and changes the `url` in `src/content/site.yaml` per build, so canonical links and the sitemap point to the theme's own subdomain. It restores `site.yaml` afterwards. `src/themes/website/theme.ts` extends `siteTheme`, the theme named in `site.yaml`.
+`build:themes` selects each theme with the `SPROUTSITE_THEME` environment variable and changes the `url` in `src/content/site.yaml` per build, so canonical links and the sitemap point to the theme's own subdomain. It also points the favicons at the theme's own set. It restores `site.yaml` afterwards. `src/themes/website/theme.ts` extends `siteTheme`, the theme named in `site.yaml`.
 
 `preview:themes` serves the existing builds and does not rebuild them: run `npm run build:themes` first and again after every change. Like the production server, it serves `index.html` for folders, redirects folder paths without a trailing slash and answers unknown paths with `404.html` and status 404.
 
-To preview another theme locally, run `SPROUTSITE_THEME=minimal npm run dev` or `SPROUTSITE_THEME=immersive npm run dev`. Changing `theme` in `src/content/site.yaml` works too, but do not commit that change.
+To preview another theme locally, run `SPROUTSITE_THEME=minimal npm run dev` or `SPROUTSITE_THEME=immersive npm run dev`; the preview keeps the Default favicons. Changing `theme` in `src/content/site.yaml` works too, but do not commit that change.
 
 ## Test against an unreleased Sproutsite
 
