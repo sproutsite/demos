@@ -7,6 +7,12 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-30
+
+### Changed
+
+- The favicons show only the Sproutsite symbol in the theme's color on a transparent background, like Sproutsite's own icons. In a dark color scheme, the SVG favicon switches to a lighter tint so the symbol stays visible on dark tab bars.
+
 ## [0.2.1] - 2026-12-30
 
 ### Changed
