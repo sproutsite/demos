@@ -1,18 +1,19 @@
 // Generates one favicon set per official theme into
 // public/branding/favicons/<theme>/: the monochrome Sproutsite symbol from
 // branding/sproutsite-symbol-mono-navy.svg, recolored in the theme's primary
-// color on the theme's page background. build-themes.ts points site.yaml at
-// the set of the theme it builds.
+// color on a transparent background, like Sproutsite's own icons. In a dark
+// color scheme, favicon.svg switches to a lighter tint of that color.
+// build-themes.ts points site.yaml at the set of the theme it builds.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
-// Primary color and page background of each official theme, as in the
-// theme palettes of Sproutsite (src/themes/base/colors.ts).
+// Primary color of each official theme, as in the theme palettes of
+// Sproutsite (src/themes/base/colors.ts).
 const themes = {
-    default: { symbol: '#134b70', background: '#ffffff' },
-    minimal: { symbol: '#2f6b5a', background: '#ffffff' },
-    immersive: { symbol: '#0e6670', background: '#ffffff' },
-    warm: { symbol: '#a63d24', background: '#fffaf4' },
+    default: '#134b70',
+    minimal: '#2f6b5a',
+    immersive: '#0e6670',
+    warm: '#a63d24',
 } as const;
 
 const sourceColor = '#0b1f3a';
@@ -20,21 +21,36 @@ const source = await readFile(
     new URL('../branding/sproutsite-symbol-mono-navy.svg', import.meta.url),
     'utf8',
 );
-const inner = /<svg[^>]*>([\s\S]*)<\/svg>/.exec(source)?.[1];
-if (!inner?.includes(sourceColor))
+if (!source.includes(sourceColor))
     throw new Error(`The source symbol must be filled with ${sourceColor}.`);
-const sourceSize = 254;
 
-/** The symbol at `size` px, centered on a 64 × 64 tile. */
-const icon = (
-    colors: { symbol: string; background: string },
-    size: number,
-    radius: number,
-) => {
-    const offset = (64 - size) / 2;
-    const symbol = inner.replaceAll(sourceColor, colors.symbol);
-    return `<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64"><rect width="64" height="64" rx="${radius}" fill="${colors.background}"/><g transform="translate(${offset} ${offset}) scale(${size / sourceSize})">${symbol}</g></svg>\n`;
-};
+/** Mixes `share` white into a #rrggbb color. */
+const lighten = (color: string, share: number) =>
+    '#' +
+    [1, 3, 5]
+        .map((index) => {
+            const channel = Number.parseInt(color.slice(index, index + 2), 16);
+            return Math.round(channel + (255 - channel) * share)
+                .toString(16)
+                .padStart(2, '0');
+        })
+        .join('');
+
+// 30 % white gives every theme color at least 3:1 contrast against a dark
+// browser tab bar such as #202124.
+const darkSchemeShare = 0.3;
+
+/** The source symbol, recolored. */
+const icon = (color: string) => source.replaceAll(sourceColor, color);
+
+/** The symbol with a lighter fill for dark color schemes. */
+const adaptiveIcon = (color: string) =>
+    icon(color)
+        .replaceAll(`fill="${color}"`, `class="symbol" fill="${color}"`)
+        .replace(
+            /(<svg[^>]*>)/,
+            `$1<style>@media (prefers-color-scheme: dark){.symbol{fill:${lighten(color, darkSchemeShare)}}}</style>`,
+        );
 
 const png = (svg: string, size: number) =>
     sharp(Buffer.from(svg), { density: 300 })
@@ -60,17 +76,16 @@ const ico = (frames: { size: number; data: Buffer }[]) => {
     return Buffer.concat([directory, ...frames.map(({ data }) => data)]);
 };
 
-for (const [theme, colors] of Object.entries(themes)) {
+for (const [theme, color] of Object.entries(themes)) {
     const output = new URL(
         `../public/branding/favicons/${theme}/`,
         import.meta.url,
     );
     await mkdir(output, { recursive: true });
-    // Browser tabs: a rounded light tile keeps the symbol visible on dark
-    // tab bars. App icons: a full square; the system applies its own mask.
-    const favicon = icon(colors, 48, 14);
-    const appIcon = icon(colors, 40, 0);
-    await writeFile(new URL('favicon.svg', output), favicon);
+    // Only the SVG can follow the color scheme; the raster files keep the
+    // theme color.
+    const favicon = icon(color);
+    await writeFile(new URL('favicon.svg', output), adaptiveIcon(color));
     const frames = await Promise.all(
         [16, 32, 48].map(async (size) => ({
             size,
@@ -80,12 +95,12 @@ for (const [theme, colors] of Object.entries(themes)) {
     await writeFile(new URL('favicon.ico', output), ico(frames));
     await writeFile(
         new URL('apple-touch-icon.png', output),
-        await png(appIcon, 180),
+        await png(favicon, 180),
     );
     for (const size of [192, 512])
         await writeFile(
             new URL(`icon-${size}.png`, output),
-            await png(appIcon, size),
+            await png(favicon, size),
         );
     console.log(`Generated favicons for ${theme}.`);
 }
