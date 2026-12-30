@@ -7,6 +7,8 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.2.3] - 2026-12-30
+
 ### Changed
 
 - The logo in the header and footer is the Sproutsite symbol in the theme's color, like the favicon, with a lighter tint over the hero and on dark footers. Logo and favicons now live in `public/branding/themes/<theme>/`; `npm run branding:generate` replaces `npm run favicons:generate`.
