@@ -27,6 +27,7 @@ One website, built once per official [Sproutsite](https://sproutsite.dev/) theme
 | Default   | https://demo-default.sproutsite.dev/   |
 | Minimal   | https://demo-minimal.sproutsite.dev/   |
 | Immersive | https://demo-immersive.sproutsite.dev/ |
+| Warm      | https://demo-warm.sproutsite.dev/      |
 
 The website belongs to Ferncastle IT, a fictional IT consultancy for small offices. It is bilingual: English at `/`, German under `/de/`. Pages, texts and settings are identical in every demo; only the theme changes.
 
@@ -47,15 +48,15 @@ docs/images.md            prompts and provenance of the demo images
 
 Run them in `site/` with the Node.js version from `site/.nvmrc`.
 
-| Command                             | What it does                                                                                                                     |
-| ----------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
-| `npm ci`                            | Installs the locked dependencies.                                                                                                |
-| `npm run dev`                       | Previews the website with the Default theme.                                                                                     |
-| `npm run check`                     | Checks content, TypeScript and that the demo version matches everywhere.                                                         |
-| `npm run build:themes`              | Builds all themes into `dist/default/`, `dist/minimal/`, `dist/immersive/`.                                                      |
-| `npm run build:themes -- minimal`   | Builds only the named themes.                                                                                                    |
-| `npm run preview:themes`            | Serves the builds from `build:themes` on http://localhost:4401 (Default), 4402 (Minimal) and 4403 (Immersive). Stop with Ctrl+C. |
-| `npm run preview:themes -- minimal` | Serves only the named themes.                                                                                                    |
+| Command                             | What it does                                                                                                                                  |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| `npm ci`                            | Installs the locked dependencies.                                                                                                             |
+| `npm run dev`                       | Previews the website with the Default theme.                                                                                                  |
+| `npm run check`                     | Checks content, TypeScript and that the demo version matches everywhere.                                                                      |
+| `npm run build:themes`              | Builds all themes into `dist/default/`, `dist/minimal/`, `dist/immersive/`, `dist/warm/`.                                                     |
+| `npm run build:themes -- minimal`   | Builds only the named themes.                                                                                                                 |
+| `npm run preview:themes`            | Serves the builds from `build:themes` on http://localhost:4401 (Default), 4402 (Minimal), 4403 (Immersive) and 4404 (Warm). Stop with Ctrl+C. |
+| `npm run preview:themes -- minimal` | Serves only the named themes.                                                                                                                 |
 
 `build:themes` selects each theme with the `SPROUTSITE_THEME` environment variable and changes the `url` in `src/content/site.yaml` per build, so canonical links and the sitemap point to the theme's own subdomain. It restores `site.yaml` afterwards. `src/themes/website/theme.ts` extends `siteTheme`, the theme named in `site.yaml`.
 

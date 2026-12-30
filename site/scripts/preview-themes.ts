@@ -8,7 +8,12 @@ import { createServer } from 'node:http';
 import { extname, join, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-const ports = { default: 4401, minimal: 4402, immersive: 4403 } as const;
+const ports = {
+    default: 4401,
+    minimal: 4402,
+    immersive: 4403,
+    warm: 4404,
+} as const;
 type Theme = keyof typeof ports;
 const themes = Object.keys(ports) as Theme[];
 

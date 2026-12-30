@@ -4,7 +4,7 @@ The two blog images were generated from the prompts below. To replace one, keep 
 
 ## Style for all demo images
 
-The same images appear in all three themes, and Immersive tints background images with its palette. Keep the images neutral so they fit each theme: soft, polished 3D illustration with matte, clay-like surfaces, soft studio light from the upper left, delicate contact shadows. Light warm-gray studio background, mostly white and light-gray objects, small accents in muted slate blue. No people, no text, no logos, no brand names, no glow, no glassmorphism. Landscape, 16:9, subject large and close to the camera, occupying about 75–80% of the width, essential parts in the central area so a card crop keeps them.
+The same images appear in every theme, and Immersive and Warm tint background images with their palettes. Keep the images neutral so they fit each theme: soft, polished 3D illustration with matte, clay-like surfaces, soft studio light from the upper left, delicate contact shadows. Light warm-gray studio background, mostly white and light-gray objects, small accents in muted slate blue. No people, no text, no logos, no brand names, no glow, no glassmorphism. Landscape, 16:9, subject large and close to the camera, occupying about 75–80% of the width, essential parts in the central area so a card crop keeps them.
 
 ## Images
 

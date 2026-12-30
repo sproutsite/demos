@@ -7,6 +7,14 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Added
+
+- A fourth demo in the Warm theme at https://demo-warm.sproutsite.dev/, with links in the footer, on the homepage and in the README.
+
+### Changed
+
+- Use Sproutsite 0.8.19.
+
 ## [0.1.12] - 2026-12-29
 
 ### Changed

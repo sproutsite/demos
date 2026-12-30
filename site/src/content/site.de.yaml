@@ -37,6 +37,9 @@ footer:
               - label: Theme Immersive
                 href: https://demo-immersive.sproutsite.dev/de/
                 icon: Mountain
+              - label: Theme Warm
+                href: https://demo-warm.sproutsite.dev/de/
+                icon: Flame
         - title: Ferncastle IT
           links:
               - label: Leistungen
