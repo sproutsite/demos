@@ -7,6 +7,12 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.2.4] - 2026-12-30
+
+### Changed
+
+- Use Sproutsite 0.8.20. The Minimal demo has a sage-green footer like its hero, with the logo variant for dark surfaces.
+
 ## [0.2.3] - 2026-12-30
 
 ### Changed
