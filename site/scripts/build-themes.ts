@@ -1,6 +1,7 @@
 // Builds the demo website once per official Sproutsite theme into
 // ../dist/<theme>/. SPROUTSITE_THEME selects the theme for each build; the
-// production URL and the favicon set in src/content/site.yaml change per build
+// production URL and the logo and favicon set in src/content/site.yaml change
+// per build
 // and are restored afterwards, also on failure.
 import { execFileSync } from 'node:child_process';
 import { readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -28,9 +29,11 @@ const originalSite = readFileSync(siteFile, 'utf8');
 const urlLine = /^url: .*$/m;
 if (!urlLine.test(originalSite))
     throw new Error(`${siteFile} must contain a top-level url.`);
-const favicons = '/branding/favicons/default/';
-if (!originalSite.includes(favicons))
-    throw new Error(`${siteFile} must use the favicons in ${favicons}.`);
+const branding = '/branding/themes/default/';
+if (!originalSite.includes(branding))
+    throw new Error(
+        `${siteFile} must use the logo and favicons in ${branding}.`,
+    );
 
 try {
     for (const theme of selected) {
@@ -38,7 +41,7 @@ try {
             siteFile,
             originalSite
                 .replace(urlLine, `url: https://demo-${theme}.sproutsite.dev`)
-                .replaceAll(favicons, `/branding/favicons/${theme}/`),
+                .replaceAll(branding, `/branding/themes/${theme}/`),
         );
         rmSync(output(theme), { recursive: true, force: true });
         console.log(`Building ${theme} → dist/${theme}/`);

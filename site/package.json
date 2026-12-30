@@ -13,7 +13,7 @@
         "preview": "astro preview",
         "build:themes": "node scripts/build-themes.ts",
         "preview:themes": "node scripts/preview-themes.ts",
-        "favicons:generate": "node scripts/generate-favicons.ts"
+        "branding:generate": "node scripts/generate-branding.ts"
     },
     "dependencies": {
         "@astrojs/mdx": "^8.1.6",

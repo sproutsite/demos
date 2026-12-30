@@ -8,18 +8,19 @@ i18n:
     defaultLocale: en
     locales: [en, de]
 branding:
+    # build:themes replaces themes/default/ with the theme it builds.
     logo:
-        src: /branding/logo.svg
+        src: /branding/themes/default/logo.svg
+        srcOnDark: /branding/themes/default/logo-on-dark.svg
         width: 40
         height: 40
         showName: true
     icons:
-        # build:themes replaces default/ with the theme it builds.
-        favicon: /branding/favicons/default/favicon.svg
-        shortcut: /branding/favicons/default/favicon.ico
-        appleTouch: /branding/favicons/default/apple-touch-icon.png
-        app192: /branding/favicons/default/icon-192.png
-        app512: /branding/favicons/default/icon-512.png
+        favicon: /branding/themes/default/favicon.svg
+        shortcut: /branding/themes/default/favicon.ico
+        appleTouch: /branding/themes/default/apple-touch-icon.png
+        app192: /branding/themes/default/icon-192.png
+        app512: /branding/themes/default/icon-512.png
     sharingImage:
         src: /branding/sharing-image.png
         alt: Ferncastle IT website preview

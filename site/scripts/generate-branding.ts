@@ -1,8 +1,9 @@
-// Generates one favicon set per official theme into
-// public/branding/favicons/<theme>/: the monochrome Sproutsite symbol from
+// Generates the logo and favicons of each official theme into
+// public/branding/themes/<theme>/: the monochrome Sproutsite symbol from
 // branding/sproutsite-symbol-mono-navy.svg, recolored in the theme's primary
-// color on a transparent background, like Sproutsite's own icons. In a dark
-// color scheme, favicon.svg switches to a lighter tint of that color.
+// color on a transparent background, like Sproutsite's own icons.
+// logo-on-dark.svg, for the header over the hero and the footer, and
+// favicon.svg in a dark color scheme use a lighter tint of that color.
 // build-themes.ts points site.yaml at the set of the theme it builds.
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
@@ -38,7 +39,7 @@ const lighten = (color: string, share: number) =>
 
 // 30 % white gives every theme color at least 3:1 contrast against a dark
 // browser tab bar such as #202124.
-const darkSchemeShare = 0.3;
+const darkShare = 0.3;
 
 /** The source symbol, recolored. */
 const icon = (color: string) => source.replaceAll(sourceColor, color);
@@ -49,7 +50,7 @@ const adaptiveIcon = (color: string) =>
         .replaceAll(`fill="${color}"`, `class="symbol" fill="${color}"`)
         .replace(
             /(<svg[^>]*>)/,
-            `$1<style>@media (prefers-color-scheme: dark){.symbol{fill:${lighten(color, darkSchemeShare)}}}</style>`,
+            `$1<style>@media (prefers-color-scheme: dark){.symbol{fill:${lighten(color, darkShare)}}}</style>`,
         );
 
 const png = (svg: string, size: number) =>
@@ -78,7 +79,7 @@ const ico = (frames: { size: number; data: Buffer }[]) => {
 
 for (const [theme, color] of Object.entries(themes)) {
     const output = new URL(
-        `../public/branding/favicons/${theme}/`,
+        `../public/branding/themes/${theme}/`,
         import.meta.url,
     );
     await mkdir(output, { recursive: true });
@@ -86,6 +87,11 @@ for (const [theme, color] of Object.entries(themes)) {
     // theme color.
     const favicon = icon(color);
     await writeFile(new URL('favicon.svg', output), adaptiveIcon(color));
+    await writeFile(new URL('logo.svg', output), favicon);
+    await writeFile(
+        new URL('logo-on-dark.svg', output),
+        icon(lighten(color, darkShare)),
+    );
     const frames = await Promise.all(
         [16, 32, 48].map(async (size) => ({
             size,
@@ -102,5 +108,5 @@ for (const [theme, color] of Object.entries(themes)) {
             new URL(`icon-${size}.png`, output),
             await png(favicon, size),
         );
-    console.log(`Generated favicons for ${theme}.`);
+    console.log(`Generated logo and favicons for ${theme}.`);
 }
