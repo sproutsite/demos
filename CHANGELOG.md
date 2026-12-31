@@ -7,6 +7,17 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+## [0.3.0] - 2026-12-31
+
+### Added
+
+- A Studio demo at https://demo-studio.sproutsite.dev/ with its own logo and favicons in near black. `npm run build:themes` builds it into `dist/studio/`, `npm run preview:themes` serves it on port 4405, and every demo links to it in the footer and on the About this demo page.
+
+### Changed
+
+- Use Sproutsite 0.8.21.
+- The light logo variant on dark surfaces and the favicon in a dark color scheme now reach at least 3:1 contrast against the theme's brand surface and a dark browser tab bar. In the Minimal demo, the symbol in the sage-green footer is clearly visible.
+
 ## [0.2.4] - 2026-12-30
 
 ### Changed
