@@ -7,7 +7,14 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 
-const themes = ['default', 'minimal', 'immersive', 'warm', 'studio'] as const;
+const themes = [
+    'default',
+    'minimal',
+    'immersive',
+    'warm',
+    'studio',
+    'tech',
+] as const;
 type Theme = (typeof themes)[number];
 
 const project = fileURLToPath(new URL('../', import.meta.url));

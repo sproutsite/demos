@@ -7,6 +7,14 @@ and this project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.ht
 
 ## [Unreleased]
 
+### Added
+
+- A Tech demo at https://demo-tech.sproutsite.dev/ with its own logo and favicons in violet. `npm run build:themes` builds it into `dist/tech/`, `npm run preview:themes` serves it on port 4406, and every demo links to it in the footer and on the About this demo page.
+
+### Changed
+
+- Use Sproutsite 0.8.23.
+
 ## [0.3.0] - 2026-12-31
 
 ### Added

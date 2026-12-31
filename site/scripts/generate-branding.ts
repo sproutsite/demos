@@ -17,6 +17,7 @@ const themes = {
     immersive: { color: '#0e6670', brand: '#0a2a30' },
     warm: { color: '#a63d24', brand: '#4a1f14' },
     studio: { color: '#141414', brand: '#141414' },
+    tech: { color: '#a78bfa', brand: '#120f2e' },
 } as const;
 
 const sourceColor = '#0b1f3a';

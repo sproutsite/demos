@@ -43,6 +43,9 @@ footer:
               - label: Theme Studio
                 href: https://demo-studio.sproutsite.dev/de/
                 icon: Ruler
+              - label: Theme Tech
+                href: https://demo-tech.sproutsite.dev/de/
+                icon: Terminal
         - title: Ferncastle IT
           links:
               - label: Leistungen
