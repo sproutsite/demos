@@ -8,13 +8,15 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import sharp from 'sharp';
 
-// Primary color of each official theme, as in the theme palettes of
-// Sproutsite (src/themes/base/colors.ts).
+// Primary color and brand surface of each official theme, as in the theme
+// palettes of Sproutsite (src/themes/base/colors.ts). The brand surface is
+// the dark hero and footer background behind logo-on-dark.svg.
 const themes = {
-    default: '#134b70',
-    minimal: '#2f6b5a',
-    immersive: '#0e6670',
-    warm: '#a63d24',
+    default: { color: '#134b70', brand: '#071a36' },
+    minimal: { color: '#2f6b5a', brand: '#2f6b5a' },
+    immersive: { color: '#0e6670', brand: '#0a2a30' },
+    warm: { color: '#a63d24', brand: '#4a1f14' },
+    studio: { color: '#141414', brand: '#141414' },
 } as const;
 
 const sourceColor = '#0b1f3a';
@@ -37,20 +39,50 @@ const lighten = (color: string, share: number) =>
         })
         .join('');
 
-// 30 % white gives every theme color at least 3:1 contrast against a dark
-// browser tab bar such as #202124.
-const darkShare = 0.3;
+/** Relative luminance of a #rrggbb color (WCAG 2). */
+const luminance = (color: string) => {
+    const [red, green, blue] = [1, 3, 5].map((index) => {
+        const channel =
+            Number.parseInt(color.slice(index, index + 2), 16) / 255;
+        return channel <= 0.04045
+            ? channel / 12.92
+            : ((channel + 0.055) / 1.055) ** 2.4;
+    });
+    return 0.2126 * red! + 0.7152 * green! + 0.0722 * blue!;
+};
+
+/** WCAG contrast ratio of two #rrggbb colors. */
+const contrast = (first: string, second: string) => {
+    const [light, dark] = [luminance(first), luminance(second)].sort(
+        (a, b) => b - a,
+    );
+    return (light! + 0.05) / (dark! + 0.05);
+};
+
+/**
+ * The tint for dark surfaces and a dark color scheme: at least 30 % white,
+ * more until the symbol reaches 3:1 against a dark browser tab bar such as
+ * #202124 and against the theme's brand surface. A sage or near-black
+ * primary color needs more white than navy or brick.
+ */
+const darkTint = (color: string, brand: string) => {
+    let share = 0.3;
+    const tint = () => lighten(color, share);
+    while (Math.min(contrast(tint(), '#202124'), contrast(tint(), brand)) < 3)
+        share += 0.05;
+    return tint();
+};
 
 /** The source symbol, recolored. */
 const icon = (color: string) => source.replaceAll(sourceColor, color);
 
 /** The symbol with a lighter fill for dark color schemes. */
-const adaptiveIcon = (color: string) =>
+const adaptiveIcon = (color: string, dark: string) =>
     icon(color)
         .replaceAll(`fill="${color}"`, `class="symbol" fill="${color}"`)
         .replace(
             /(<svg[^>]*>)/,
-            `$1<style>@media (prefers-color-scheme: dark){.symbol{fill:${lighten(color, darkShare)}}}</style>`,
+            `$1<style>@media (prefers-color-scheme: dark){.symbol{fill:${dark}}}</style>`,
         );
 
 const png = (svg: string, size: number) =>
@@ -77,7 +109,8 @@ const ico = (frames: { size: number; data: Buffer }[]) => {
     return Buffer.concat([directory, ...frames.map(({ data }) => data)]);
 };
 
-for (const [theme, color] of Object.entries(themes)) {
+for (const [theme, { color, brand }] of Object.entries(themes)) {
+    const dark = darkTint(color, brand);
     const output = new URL(
         `../public/branding/themes/${theme}/`,
         import.meta.url,
@@ -86,12 +119,9 @@ for (const [theme, color] of Object.entries(themes)) {
     // Only the SVG can follow the color scheme; the raster files keep the
     // theme color.
     const favicon = icon(color);
-    await writeFile(new URL('favicon.svg', output), adaptiveIcon(color));
+    await writeFile(new URL('favicon.svg', output), adaptiveIcon(color, dark));
     await writeFile(new URL('logo.svg', output), favicon);
-    await writeFile(
-        new URL('logo-on-dark.svg', output),
-        icon(lighten(color, darkShare)),
-    );
+    await writeFile(new URL('logo-on-dark.svg', output), icon(dark));
     const frames = await Promise.all(
         [16, 32, 48].map(async (size) => ({
             size,

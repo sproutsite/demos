@@ -40,6 +40,9 @@ footer:
               - label: Theme Warm
                 href: https://demo-warm.sproutsite.dev/de/
                 icon: Flame
+              - label: Theme Studio
+                href: https://demo-studio.sproutsite.dev/de/
+                icon: Ruler
         - title: Ferncastle IT
           links:
               - label: Leistungen

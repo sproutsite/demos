@@ -1,7 +1,7 @@
-name: "Ferncastle IT"
+name: 'Ferncastle IT'
 url: https://demo-default.sproutsite.dev
 base: /
-# Official look: default, minimal, immersive or warm. Restart npm run dev after a change.
+# Official look: default, minimal, immersive, warm or studio. Restart npm run dev after a change.
 theme: default
 i18n:
     locale: en
@@ -77,6 +77,9 @@ footer:
               - label: Warm theme
                 href: https://demo-warm.sproutsite.dev/
                 icon: Flame
+              - label: Studio theme
+                href: https://demo-studio.sproutsite.dev/
+                icon: Ruler
         - title: Ferncastle IT
           links:
               - label: Services
